@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Popup saludo</title>
+</head>
+<body>
+
+<script>
+    // 1. Pedir el nombre con un popup
+    const nombre = prompt("¿Cuál es tu nombre?");
+
+    // 2. Crear botón
+    const boton = document.createElement("button");
+    boton.textContent = "Saludar";
+
+    // 3. Crear texto de salida
+    const texto = document.createElement("p");
+
+    // 4. Acción del botón
+    boton.onclick = function () {
+        texto.textContent = "Hola " + nombre;
+    };
+
+    // 5. Agregar al HTML
+    document.body.appendChild(boton);
+    document.body.appendChild(texto);
+</script>
+
+</body>
+</html>
